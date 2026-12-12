@@ -2,6 +2,20 @@
 
 A web-based appointment management system that allows hospital staff to register patients, manage appointment queues, call patients and display live appointment updates on a public screen.
 
+
+## Live Demo
+
+**Deployed Application:** https://hospital-appointment-system-df5p.onrender.com/
+
+### Application Pages
+- Doctor Registration: https://hospital-appointment-system-df5p.onrender.com/doctor.html
+- Public Appointment Display: https://hospital-appointment-system-df5p.onrender.com/display.html
+
+## GitHub Repository
+
+https://github.com/ChennaSreeja22/hospital-appointment-system
+
+
 ## Features
 
 - Patient registration using name and mobile number.
