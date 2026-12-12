@@ -1,0 +1,57 @@
+{
+  "TableName": "TasksTable",
+  "DataPath": "Data",
+  "Columns": [],
+  "columns": [
+    {
+      "field": "title",
+      "title": "Title",
+      "unique": true,
+      "type": "text",
+      "isInput": true,
+      "isAutoFocus": true,
+      "defaultvalue": "KeshavSoft",
+      "isConsider": true,
+      "showInUi": true
+    },
+    {
+      "field": "start",
+      "title": "Start Date",
+      "unique": false,
+      "type": "date",
+      "isDate": true,
+      "WidthOptions": {
+        "inPx": 200
+      },
+      "isConsider": true,
+      "showInUi": true
+    },
+    {
+      "field": "className",
+      "title": "Class Name",
+      "unique": false,
+      "type": "text",
+      "isInput": false,
+      "isSelect": true,
+      "isDataList": false,
+      "selectOptions": [
+        {
+          "value": "bg-primary",
+          "text": "bg-primary"
+        },
+        {
+          "value": "bg-success",
+          "text": "bg-success"
+        }
+      ],
+      "WidthOptions": {
+        "inPx": 250
+      },
+      "isConsider": true,
+      "showInUi": true
+    }
+  ],
+  "defaultObject": {
+    "title": "KeshavSoft"
+  }
+}

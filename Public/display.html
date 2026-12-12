@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Display</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2ff;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        h1 { color: #1e3a8a; }
+
+        .token {
+            font-size: 65px;
+            font-weight: bold;
+            color: #2563eb;
+            margin: 25px;
+        }
+
+        .patient {
+            font-size: 30px;
+            margin: 15px;
+        }
+
+        .status {
+            font-size: 22px;
+            color: #16a34a;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hospital Appointment Display</h1>
+        <h2>Currently Called</h2>
+        <button onclick="enableSound()">Enable Notification Sound</button>
+
+        <div class="token" id="token">---</div>
+        <div class="patient" id="patient">Please Wait</div>
+        <div class="status" id="status">Waiting for appointment</div>
+
+        <h2>Latest Appointments</h2>
+        <div id="latestAppointments"></div>
+    </div>
+
+    <script src="display.js"></script>
+</body>
+</html>

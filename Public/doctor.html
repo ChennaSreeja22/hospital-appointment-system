@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor - Appointment Management</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h1, h2 { color: #1f2937; }
+
+        input {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 11px 18px;
+            border: none;
+            border-radius: 5px;
+            background: #2563eb;
+            color: white;
+            cursor: pointer;
+            margin: 4px;
+        }
+
+        button:hover { background: #1d4ed8; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th { background: #e5e7eb; }
+
+        #message { margin-top: 12px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Doctor Appointment Management</h1>
+
+        <h2>Register Patient</h2>
+
+        <form id="appointmentForm">
+            <input
+                type="text"
+                id="patientName"
+                placeholder="Patient Name"
+                required
+            >
+
+            <input
+                type="tel"
+                id="mobileNumber"
+                placeholder="Mobile Number"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                required
+            >
+
+            <button type="submit">Register Appointment</button>
+        </form>
+
+        <p id="message"></p>
+
+        <h2>Appointment List</h2>
+
+        <button onclick="loadAppointments()">Refresh</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Token</th>
+                    <th>Patient</th>
+                    <th>Mobile</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="appointmentList"></tbody>
+        </table>
+
+        <h2>Public Display</h2>
+        <a href="display.html" target="_blank">Open Public Display</a>
+    </div>
+
+    <script src="doctor.js"></script>
+</body>
+</html>

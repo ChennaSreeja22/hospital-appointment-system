@@ -1,0 +1,8 @@
+POST http://localhost:3000/V1/TasksTable/InsertAndReturnPk_11Mar2026
+Content-Type: application/json
+
+{
+    "title": "",
+    "start": "",
+    "className": ""
+}

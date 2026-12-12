@@ -1,0 +1,43 @@
+{
+  "tableName": "TasksTable",
+  "columns": [
+    {
+      "field": "patientName",
+      "title": "Patient Name",
+      "type": "text",
+      "isInput": true,
+      "isConsider": true,
+      "showInUi": true
+    },
+    {
+      "field": "mobileNumber",
+      "title": "Mobile Number",
+      "type": "text",
+      "isInput": true,
+      "isConsider": true,
+      "showInUi": true
+    },
+    {
+      "field": "appointmentNumber",
+      "title": "Appointment Number",
+      "type": "number",
+      "isConsider": true,
+      "showInUi": true
+    },
+    {
+      "field": "status",
+      "title": "Status",
+      "type": "text",
+      "isConsider": true,
+      "showInUi": true
+    }
+  ],
+  "data": [],
+  "Vertical": [],
+  "SubRoutes": ["Read", "Insert"],
+  "NonSecured": {
+    "SubRoutes": ["Read", "Insert", "InsertAndReturnPk", "ShowAll"]
+  },
+  "PrimarykeyTableNames": [],
+  "PrimarykeyTables": []
+}

@@ -1,0 +1,8 @@
+POST http://localhost:3000/V1/TasksTable/Pipe_28Feb2026
+Content-Type: application/json
+
+{
+    "title": "",
+    "start": "",
+    "className": ""
+}
