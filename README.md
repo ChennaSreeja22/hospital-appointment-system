@@ -15,10 +15,14 @@ A web-based appointment management system that allows hospital staff to register
 ## Application Screenshots
 
 ### 1. Doctor Registration Dashboard
-![Doctor Registration](screenshots/doctor-registration.png)
+
+![Doctor Registration Dashboard](./screenshots/doctor-registration.png)
 
 ### 2. Public Appointment Display
-![Public Appointment Display](screenshots/public-display.png)
+
+![Public Appointment Display](./screenshots/public-display.png)
+
+
 
 
 ## GitHub Repository
