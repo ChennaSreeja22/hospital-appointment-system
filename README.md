@@ -11,6 +11,16 @@ A web-based appointment management system that allows hospital staff to register
 - Doctor Registration: https://hospital-appointment-system-df5p.onrender.com/doctor.html
 - Public Appointment Display: https://hospital-appointment-system-df5p.onrender.com/display.html
 
+
+## Application Screenshots
+
+### 1. Doctor Registration Dashboard
+![Doctor Registration](screenshots/doctor-registration.png)
+
+### 2. Public Appointment Display
+![Public Appointment Display](screenshots/public-display.png)
+
+
 ## GitHub Repository
 
 https://github.com/ChennaSreeja22/hospital-appointment-system
